@@ -1,0 +1,29 @@
+[package]
+name = "rsyncable"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.88"
+authors = ["Fernando Dilland"]
+description = "Compressed files that change little when their content changes little, for rsync and backups, with any compressor"
+license = "MIT"
+repository = "https://github.com/fernandodilland/rsyncable"
+documentation = "https://docs.rs/rsyncable"
+readme = "README.md"
+keywords = ["rsyncable", "gzip", "rsync", "compression", "backup"]
+categories = ["compression"]
+exclude = [".github/", "docs/"]
+
+[dependencies]
+
+[dev-dependencies]
+flate2 = { version = "1", default-features = false, features = ["zlib-rs"] }
+lz4_flex = "1"
+proptest = "1"
+zstd = "0.14"
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }

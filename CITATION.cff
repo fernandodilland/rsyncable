@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: rsyncable
+abstract: "Compressed files that change little when their content changes little, for rsync and backups, with any compressor"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Dilland
+    website: https://fernandodilland.com
+repository-code: https://github.com/fernandodilland/rsyncable
+license: MIT
+version: 1.0.0
+date-released: "2026-12-30"
